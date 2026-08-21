@@ -1,0 +1,24 @@
+========================================
+       FLAG REGISTER TESTBENCH
+========================================
+TEST 1: Normal result
+Result=00000101 CF=0 ZF=0 SF=0 OF=0
+
+TEST 2: Zero result
+Result=00000000 CF=0 ZF=1 SF=0 OF=0
+
+TEST 3: Negative result
+Result=10000001 CF=0 ZF=0 SF=1 OF=0
+
+TEST 4: Carry flag
+Result=00000000 CF=1 ZF=1 SF=0 OF=0
+
+TEST 5: Overflow flag
+Result=10000000 CF=0 ZF=0 SF=1 OF=1
+
+TEST 6: Multiple flags
+Result=00000000 CF=1 ZF=1 SF=0 OF=1
+
+========================================
+       SIMULATION COMPLETED
+========================================
